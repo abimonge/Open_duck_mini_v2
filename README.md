@@ -30,7 +30,6 @@ This repository records the complete project process: bill of materials, 3D prin
 | Physical Robot | Pending | Waiting for printed parts and components |
 
 ## Repository Structure
-## Repository Structure
 
 ```text
 .
