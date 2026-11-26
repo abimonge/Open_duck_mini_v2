@@ -30,7 +30,10 @@ This repository records the complete project process: bill of materials, 3D prin
 | Physical Robot | Pending | Waiting for printed parts and components |
 
 ## Repository Structure
+## Repository Structure
 
+```text
+.
 ├── bom/                # Bill of materials and supplier references
 ├── printing/           # STL inventory, print settings, and print log
 ├── assembly/           # Mechanical assembly instructions and photos
@@ -41,3 +44,4 @@ This repository records the complete project process: bill of materials, 3D prin
 ├── docs/               # Decisions, project log, and references
 ├── media/              # Images, videos, screenshots, and renders
 └── scripts/            # Useful setup or analysis scripts
+```
